@@ -23,7 +23,7 @@
       assign hamburger_image = 'hamburger-dark-green.png'
   endcase
 
-  assign show_promo_banner = false
+  assign show_promo_banner = true
 %}
 {% comment %} bring below code up underneath show_promo_banner assignment for conditional banner
   Adam mentioned only showing this at select times so probably need to add another conditional
@@ -38,7 +38,7 @@
       {% for i in (1..2) %}
         <div class="srn-promo__group" {% if i == 2 %}aria-hidden="true"{% endif %}>
           {% for j in (1..8) %}
-            <span class="srn-promo__item">FREE SHIPPING ON ALL ORDERS THIS WEEKEND</span>
+            <span class="srn-promo__item">COMPLIMENTARY SHIPPING ON ORDERS OVER $150 — THROUGH SUNDAY, DECEMBER 20</span>
             <img src="{{ 'inchworm-light-green.png' | asset_url }}" alt="Spring Road Nursery" width="auto" height="25px"/>
           {% endfor %}
         </div>
